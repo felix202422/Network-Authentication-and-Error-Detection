@@ -1,0 +1,2 @@
+# Application uses Python standard-library modules.
+# Tkinter is provided by the operating system package (e.g. python3-tk).
