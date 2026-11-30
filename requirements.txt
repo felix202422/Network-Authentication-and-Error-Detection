@@ -1,2 +1,5 @@
-# Application uses Python standard-library modules.
-# Tkinter is provided by the operating system package (e.g. python3-tk).
+# No third-party Python packages are required.
+# Both applications import only modules from the Python standard library.
+# Tkinter is a standard-library module, but on Debian-based systems it is
+# installed separately from Python: sudo apt install -y python3-tk
+# (There is deliberately nothing for pip to install here.)
